@@ -1,0 +1,30 @@
+{"timestamp":"00:00:05.169","source":"Server","level":"LOG","message":"- Cache Components enabled"}
+{"timestamp":"00:00:05.170","source":"Server","level":"LOG","message":"- Partial Prefetching enabled"}
+{"timestamp":"00:00:05.170","source":"Server","level":"LOG","message":"- Experiments (use with caution):"}
+{"timestamp":"00:00:05.170","source":"Server","level":"LOG","message":"  ✓ agentFeedback"}
+{"timestamp":"00:00:05.170","source":"Server","level":"LOG","message":""}
+{"timestamp":"00:00:09.430","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\35T1\\\\Documents\\\\Inumaki-david\\\\frontend\\\\Next\\\\todo-app\\\\node_modules\\\\next\\\\dist\\\\next-devtools\\\\shared\")."}
+{"timestamp":"00:00:12.285","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"01:41:34.048","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:25.418","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:31.092","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:34.581","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:39.109","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:41.389","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:43.310","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:45.678","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:48.217","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:51.288","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:42:57.625","source":"Server","level":"LOG","message":"  Reload env: .env.local"}
+{"timestamp":"01:44:48.366","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\35T1\\\\Documents\\\\Inumaki-david\\\\frontend\\\\Next\\\\todo-app\\\\node_modules\\\\bson\\\\lib\\\\bson.bundle.js.map\")."}
+{"timestamp":"01:44:49.366","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (1.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\35T1\\\\Documents\\\\Inumaki-david\\\\frontend\\\\Next\\\\todo-app\\\\node_modules\\\\mongoose\\\\lib\\\\helpers\\\\schematype\")."}
+{"timestamp":"01:44:51.368","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (3.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\35T1\\\\Documents\\\\Inumaki-david\\\\frontend\\\\Next\\\\todo-app\\\\node_modules\\\\mongoose\\\\lib\\\\types\\\\documentArray\")."}
+{"timestamp":"01:45:09.608","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\35T1\\\\Documents\\\\Inumaki-david\\\\frontend\\\\Next\\\\todo-app\\\\node_modules\\\\mongodb\\\\lib\\\\operations\")."}
+{"timestamp":"01:45:10.608","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (1.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\35T1\\\\Documents\\\\Inumaki-david\\\\frontend\\\\Next\\\\todo-app\\\\node_modules\\\\mongodb\\\\lib\\\\cursor\\\\explainable_cursor.js.map\")."}
+{"timestamp":"01:45:13.115","source":"Server","level":"LOG","message":"  Turbopack has seen frequent file updates and is waiting for the filesystem to settle (0.5s elapsed so far; last modified: \"\\\\\\\\?\\\\C:\\\\Users\\\\35T1\\\\Documents\\\\Inumaki-david\\\\frontend\\\\Next\\\\todo-app\\\\node_modules\\\\mongodb\\\\src\\\\write_concern.ts\")."}
+{"timestamp":"01:53:18.788","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"01:53:20.714","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"01:53:20.743","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"01:53:20.760","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"01:53:20.925","source":"Browser","level":"ERROR","message":"Uncaught PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"01:53:20.925","source":"Server","level":"ERROR","message":"[browser] \"\\u001b[31mUncaught PageNotFoundError: Cannot find module for page: route not found /_not-found/page\\u001b[39m\""}
