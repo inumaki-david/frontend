@@ -1,0 +1,74 @@
+[
+  {
+    "id": "p-001",
+    "name": "Luminária de mesa Aura",
+    "category": "Casa",
+    "price": 189.9,
+    "description": "Luz suave e design minimalista para acompanhar suas leituras e desacelerar o fim do dia.",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85",
+    "featured": true,
+    "onSale": false,
+    "inStock": true,
+    "discount": 0
+  },
+  {
+    "id": "p-002",
+    "name": "Bolsa tiracolo Nara",
+    "category": "Acessórios",
+    "price": 249.9,
+    "description": "Bolsa versátil em material resistente, com espaço para o essencial do seu dia.",
+    "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85",
+    "featured": false,
+    "onSale": true,
+    "inStock": true,
+    "discount": 15
+  },
+  {
+    "id": "p-003",
+    "name": "Fone sem fio Pulse",
+    "category": "Eletrônicos",
+    "price": 329.9,
+    "description": "Som envolvente, conexão simples e bateria para acompanhar sua rotina.",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85",
+    "featured": true,
+    "onSale": false,
+    "inStock": true,
+    "discount": 0
+  },
+  {
+    "id": "p-004",
+    "name": "Camiseta essencial",
+    "category": "Roupas",
+    "price": 89.9,
+    "description": "Algodão macio e caimento confortável para criar combinações sem esforço.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "featured": false,
+    "onSale": false,
+    "inStock": true,
+    "discount": 0
+  },
+  {
+    "id": "p-005",
+    "name": "Vaso cerâmico Brisa",
+    "category": "Casa",
+    "price": 119.9,
+    "description": "Peça artesanal de acabamento natural para trazer textura e personalidade ao ambiente.",
+    "image": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?auto=format&fit=crop&w=900&q=85",
+    "featured": false,
+    "onSale": true,
+    "inStock": true,
+    "discount": 10
+  },
+  {
+    "id": "p-006",
+    "name": "Relógio minimal",
+    "category": "Acessórios",
+    "price": 279.9,
+    "description": "Um clássico contemporâneo com mostrador limpo e pulseira confortável.",
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85",
+    "featured": false,
+    "onSale": false,
+    "inStock": false,
+    "discount": 0
+  }
+]
